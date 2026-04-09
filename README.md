@@ -57,20 +57,6 @@ Demonstrates: Conditional rendering, state logic, and multi-screen flow.
 - **Networking**: Fetch API
 - **UI Components**: FlatList, ScrollView, Image Picker
 
-## 📸 Screenshots & Demo
-
-(Add high-quality screenshots or short GIFs here for each app — this section is **very important** for recruiters and visitors)
-
-**Counter App**  
-![Counter App Screenshot](path/to/counter-screenshot.png)
-
-**Todo List App**  
-![Todo App Screenshot](path/to/todo-screenshot.png)
-
-_(Replace with actual image paths or links after uploading screenshots to your repo)_
-
-**Tip**: Record short screen recordings (using Expo Go or simulator) and convert them to GIFs for even better engagement.
-
 ## 📦 Installation & Running
 
 ```bash
