@@ -1,50 +1,88 @@
-# Welcome to your Expo app 👋
+# 📱 React Native Expo Practice Apps Collection
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+[![Expo](https://img.shields.io/badge/Expo-000020.svg?style=for-the-badge&logo=expo&logoColor=white)](https://expo.dev/)
+[![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactnative.dev/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
-## Get started
+A collection of practical mobile applications built with **React Native** and **Expo**. These projects helped me master core mobile development concepts including state management, local persistence, API integration, and device hardware features.
 
-1. Install dependencies
+Each app is a self-contained mini-project designed to demonstrate clean, modern React Native practices.
 
-   ```bash
-   npm install
-   ```
+## ✨ Features
 
-2. Start the app
+- **Hands-on learning** of essential React Native patterns
+- Clean, functional UI with responsive design
+- Proper error handling and loading states
+- Persistent data where applicable
+- Device feature integration (camera/gallery access)
 
-   ```bash
-   npx expo start
-   ```
+## 🚀 Projects Included
 
-In the output, you'll find options to open the app in a
+### 1. 🔢 Counter App
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+A dynamic counter with customizable step size.  
+**Key Features**: Increment/decrement buttons, real-time input for step value, reset functionality.  
+Demonstrates: `useState`, controlled inputs, and event handling.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+### 2. 📝 Todo List App
 
-## Get a fresh project
+A fully functional task manager with local persistence.  
+**Key Features**: Add, delete, and view tasks; data survives app restarts.  
+Demonstrates: CRUD operations, `AsyncStorage`, and list rendering.
 
-When you're ready, run:
+### 3. 🌐 Fetcher App
+
+An app that consumes public APIs and displays results efficiently.  
+**Key Features**: Data fetching, `FlatList` rendering, loading spinner, and graceful error handling.  
+Demonstrates: Async/await, `useEffect`, API integration, and network error management.
+
+### 4. 🖼️ Gallery App
+
+Image picker and gallery viewer with limits.  
+**Key Features**: Select multiple images (max 5), scrollable gallery, remove individual images.  
+Demonstrates: Expo Image Picker, image handling, and dynamic list management.
+
+### 5. 🧠 Quiz App
+
+Interactive multiple-choice quiz with scoring.  
+**Key Features**: Question navigation, instant feedback, score tracking, and results summary screen.  
+Demonstrates: Conditional rendering, state logic, and multi-screen flow.
+
+## 🛠️ Tech Stack
+
+- **Framework**: React Native + Expo
+- **Language**: JavaScript (ES6+)
+- **State Management**: React Hooks (`useState`, `useEffect`)
+- **Storage**: AsyncStorage
+- **Networking**: Fetch API
+- **UI Components**: FlatList, ScrollView, Image Picker
+
+## 📸 Screenshots & Demo
+
+(Add high-quality screenshots or short GIFs here for each app — this section is **very important** for recruiters and visitors)
+
+**Counter App**  
+![Counter App Screenshot](path/to/counter-screenshot.png)
+
+**Todo List App**  
+![Todo App Screenshot](path/to/todo-screenshot.png)
+
+_(Replace with actual image paths or links after uploading screenshots to your repo)_
+
+**Tip**: Record short screen recordings (using Expo Go or simulator) and convert them to GIFs for even better engagement.
+
+## 📦 Installation & Running
 
 ```bash
-npm run reset-project
+# Clone the repository
+git clone https://github.com/your-username/react-native-expo-practice-apps.git
+
+# Navigate to the project
+cd react-native-expo-practice-apps
+
+# Install dependencies
+npm install
+
+# Start the development server
+npx expo start
 ```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
